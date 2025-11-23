@@ -1,0 +1,11 @@
+""" Q1.Create a python program that asks the user how far they want to travel. If they want to travel less than three miles tell 
+them to ride Bicycle. if they want to travel more than three miles, but less than three hundred miles, 
+tell them to ride Motor-Cycle. if they want to travel three hundred miles or more tell them to drive Super-Car """
+
+miles=float(input("Enter the number of miles travelled"))
+if miles>0 and miles<3:
+    print("Ride Bicycle")
+elif miles>=3 and miles<300:
+    print("Ride Motor-Cycle")
+elif miles>=300:
+    print("Ride Super-car")

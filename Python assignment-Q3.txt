@@ -1,0 +1,20 @@
+"""3.You’re building a small program for a school. The user must enter the student’s name and marks in three subjects. 
+The program should calculate the total, average, and display a grade. If marks are not between 0 and 100, show an error message. 
+Concepts: Input/Output, data validation, arithmetic, if–elif–else.
+"""
+name=str(input("Enter the student's name"))
+mark_1= float(input("Enter the marks in first subjects : "))
+mark_2= float(input("Enter the marks in second subjects : "))
+mark_3= float(input("Enter the marks in third subjects : "))
+total=mark_1+mark_2+mark_3
+avg=total/3
+if mark_1<0 or mark_2<0 or mark_3<0 or mark_1>100 or mark_2>100 or mark_3>100:
+    print("Invalid input")
+if avg>=90:
+    print("Grade A")
+elif avg<90 and avg>=75:
+    print("Grade B")
+elif avg<75 and avg>=60:
+    print("Grade C")
+else:
+    print("Grade F")
